@@ -1,0 +1,59 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CineBook - Movie Ticket Booking</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎬 CineBook</h1>
+    <p>Book Your Favorite Movie Tickets Online</p>
+</header>
+
+<section class="movies">
+
+    <div class="movie-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600" alt="Movie">
+        <h3>Avengers Endgame</h3>
+        <p>₹250 Per Ticket</p>
+    </div>
+
+    <div class="movie-card">
+        <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=600" alt="Movie">
+        <h3>Spider-Man</h3>
+        <p>₹220 Per Ticket</p>
+    </div>
+
+    <div class="movie-card">
+        <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=600" alt="Movie">
+        <h3>Jawan</h3>
+        <p>₹200 Per Ticket</p>
+    </div>
+
+</section>
+
+<div class="booking">
+
+    <h2>Select Seats</h2>
+
+    <div class="screen">SCREEN</div>
+
+    <div class="seats" id="seatContainer"></div>
+
+    <div class="summary">
+        <h3>Selected Seats: <span id="count">0</span></h3>
+        <h3>Total Amount: ₹<span id="total">0</span></h3>
+    </div>
+
+    <button onclick="bookTicket()">Book Ticket</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+```
